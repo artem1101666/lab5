@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/artemysintcov/Desktop/lab5/mlruns/965447323541304318/d60b55a67bbb43a7b3f582faf907e587/artifacts
+end_time: 1779898511394
+entry_point_name: ''
+experiment_id: '965447323541304318'
+lifecycle_stage: active
+run_id: d60b55a67bbb43a7b3f582faf907e587
+run_name: DVC_forest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1779898506403
+status: 3
+tags: []
+user_id: artemysintcov

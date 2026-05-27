@@ -1,0 +1,10 @@
+artifact_location: file:///Users/artemysintcov/Desktop/lab5/mlruns/965447323541304318/models/m-017aee4872004487a94dc54d57f34253/artifacts
+creation_timestamp: 1779899686094
+experiment_id: '965447323541304318'
+last_updated_timestamp: 1779899688097
+model_id: m-017aee4872004487a94dc54d57f34253
+model_type: null
+name: model
+source_run_id: 98ed3cf915e94a3d9aa4453241151284
+status: 2
+status_message: null

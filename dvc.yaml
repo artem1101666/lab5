@@ -1,0 +1,46 @@
+stages:
+
+  prepare_dataset:
+    cmd: python src/stages/prepare_dataset.py
+    deps:
+      - src/stages/prepare_dataset.py
+      - src/config.yaml
+      - data/NKE.csv
+    outs:
+      - data/final.csv
+
+
+  data_split:
+    cmd: python src/stages/data_split.py
+    deps:
+      - src/stages/data_split.py
+      - src/config.yaml
+      - data/final.csv
+    outs:
+      - data/train.csv
+      - data/test.csv
+
+
+  train:
+    cmd: python src/stages/train.py
+    deps:
+      - src/stages/train.py
+      - src/config.yaml
+      - data/train.csv
+      - data/test.csv
+    outs:
+      - models/nke.joblib
+      - models/power.joblib
+
+  
+  evaluate:
+    cmd: python src/stages/evaluate.py
+    deps:
+      - src/stages/evaluate.py
+      - src/config.yaml
+      - models/nke.joblib
+      - models/power.joblib
+      - data/test.csv
+    metrics:
+      - dvclive/metrics.json:
+          cache: false
