@@ -11,7 +11,7 @@ data_split:
 
 train:
   cv: 5
-  model_type: "extra"          
+  model_type: "linear"          
   n_estimators: [100]
   alpha: [0.001, 0.01, 0.1, 1.0]
   model_path:  "models/nke.joblib"
